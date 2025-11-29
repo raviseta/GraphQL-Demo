@@ -1,0 +1,23 @@
+query GetCharacters($page: Int) {
+  characters(page: $page) {
+    info {
+      count
+      pages
+      next
+      prev
+    }
+    results {
+      id
+      name
+      status
+      species
+      type
+      gender
+      image
+      location {
+        name
+      }
+    }
+  }
+}
+
